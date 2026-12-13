@@ -31,20 +31,23 @@ Official public binary distribution and over-the-air (OTA) update repository for
 ## Latest Release Changelog
 
 <!-- LATEST_CHANGELOG_START -->
-### v1.0.25 (Build 125) — `2026-12-11T15:23:25Z`
+### v1.0.26 (Build 126) — `2026-12-13T03:58:17Z`
 
-- **Direct APK Download:** [`Cloudy-Pro-v1.0.25.apk`](https://github.com/Simijaat/Cloudy-Pro-Releases/releases/download/v1.0.25/Cloudy-Pro-v1.0.25.apk)
-- **SHA-256 Checksum:** `35936c6f9b67d0d3762eaa35d7ecc8211b86f0b720be68f4c559ab431ddf5237`
+- **Direct APK Download:** [`Cloudy-Pro-v1.0.26.apk`](https://github.com/Simijaat/Cloudy-Pro-Releases/releases/download/v1.0.26/Cloudy-Pro-v1.0.26.apk)
+- **SHA-256 Checksum:** `075704ba1566ff8312cc78b38204a39d7898f60de0914d18ce20ecb15135e1b4`
 
-**[2026-12-11] Final v1.0 Production Sign-Off Audit & Release Hardening**
+**[2026-12-12] Video Player Full Screen View System Fix & Landscape Overhaul**
 
-- **Gate 1 — Production R8 / ProGuard Keep Rules (`app/proguard-rules.pro`):**
-  - Added complete keep rules for `kotlinx.serialization` `@Serializable` DTOs (Turso, Cloudinary, OTA, Contacts, TransferState/Split Checkpoints, Feedback), Room `@Entity`/`@Dao`/`RoomDatabase`, WorkManager `CoroutineWorker` & `TransferActionReceiver`, and AndroidX Media3 `1.5.1` so minified Release APKs never crash on obfuscated fields or reflection.
-- **Gate 2 — GitHub Actions First-Publish SHA Guard & CRLF Parsing (`.github/workflows/build-apk.yml`):**
-  - Hardened `upsert_public_file()` to use `--jq '.sha // empty'` and validate `[[ "$existing_sha" =~ ^[0-9a-fA-F]{40}$ ]]` so an HTTP 404 on a brand-new `latest.json` or `README.md` never passes a non-SHA string to GitHub Contents API `PUT`.
-  - Normalized CRLF (`\r\n` -> `\n`) inside `extract_latest_work_entry()` for cross-platform `Work.txt` safety.
-- **Gate 4 — Native MediaMuxer Resource Cleanup (`VideoMediaProcessor.kt`):**
-  - Wrapped `splitVideoLosslessly()` with an `activeMuxer` `finally` block so mid-split exceptions never leak an unclosed `MediaMuxer`.
+- **Zero-Reload Orientation & Seamless Playback (`AndroidManifest.xml`, `MainActivity.kt`):**
+  - Added `orientation|screenSize|screenLayout|smallestScreenSize` to `MainActivity` `android:configChanges` so entering/exiting fullscreen or physically rotating the device never destroys the Activity, releases ExoPlayer, or resets playback to 0:00.
+  - Removed the redundant root `SideEffect` in `MainActivity.kt` so theme recompositions never clobber immersive dark-canvas system bar icons while `MediaViewerScreen` is active.
+- **Centralized Immersive Fullscreen Controller (`MediaViewerScreen.kt`):**
+  - Hoisted `isVideoFullscreen` & orientation control into a single `MediaViewerScreen` controller so offscreen `HorizontalPager` neighbors (`beyondViewportPageCount = 1`) can never clobber orientation or reveal system bars.
+  - Enforced sticky immersive bars (`BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE`) across fullscreen, hidden-chrome viewing, and `ON_RESUME` re-entry, plus full-bleed display cutout mode (`LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS` / `SHORT_EDGES`), locked `HorizontalPager` swiping while fullscreen, and wired top-bar Back and system Back to exit fullscreen before closing the viewer.
+  - Guaranteed clean restoration of `SCREEN_ORIENTATION_UNSPECIFIED`, system bars, and theme-appropriate bar icon colors on viewer close.
+- **Adaptive Landscape Controls, Smart Orientation & Fit/Fill Zoom (`LiquidVideoPlayer.kt`, `strings.xml`):**
+  - Detected natural video aspect ratio via Media3 `onVideoSizeChanged` so landscape videos rotate to landscape fullscreen while vertical (9:16) videos open in borderless vertical fullscreen with a 1-tap Rotate button.
+  - Added Fit vs. Fill (`RESIZE_MODE_FIT` / `RESIZE_MODE_ZOOM`) button and two-finger pinch-to-fill gesture with a transient mode badge, proper `AudioAttributes` focus & becoming-noisy handling, black shutter background, `displayCutoutPadding()`, and an inline single-row landscape scrubber so center `-10s / Play / +10s` controls never collide with the bottom control bar on compact landscape viewports.
 <!-- LATEST_CHANGELOG_END -->
 
 ---
