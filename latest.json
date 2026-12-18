@@ -1,9 +1,9 @@
 {
-  "versionCode": 132,
-  "versionName": "1.0.32",
-  "apkUrl": "https://github.com/Simijaat/Cloudy-Pro-Releases/releases/download/v1.0.32/Cloudy-Pro-v1.0.32.apk",
-  "apkSha256": "5499e833336bb3d978d966f19284ca004b72e4cdda04b723d552555031080563",
-  "apkSizeBytes": 18744386,
-  "releaseNotes": "- Restored the smooth cold-start logo morph animation gliding your chosen app icon cleanly into the top bar\n- Decluttered Cloud Storage & Nodes with cleaner pool summaries, tonal inventory strips, and quick top-bar help access\n- Redesigned the Classic Bottom Navigation Bar with stacked Material 3 icons, smooth indicator pills, and finger-slide tab switching\n- Slimmed down the Cloud Backup card and tightened gallery spacing so more photos appear immediately on screen",
-  "publishedAt": "2026-12-18T05:17:12Z"
+  "versionCode": 133,
+  "versionName": "1.0.33",
+  "apkUrl": "https://github.com/Simijaat/Cloudy-Pro-Releases/releases/download/v1.0.33/Cloudy-Pro-v1.0.33.apk",
+  "apkSha256": "69228b00bdc6d28da53c7e3782bb5043aa727eded7302dcb5ca59395703dd66a",
+  "apkSizeBytes": 18780114,
+  "releaseNotes": "- Distinct look between frosted Liquid Glass mode and clean solid Material surfaces across every screen\n- Local device profile photos with a circular top bar avatar that stays saved offline and across updates\n- New Unified Dock 3-zone connected capsule control bar in the video player\n- Refined pitch-black dark mode card contrast, consistent buttons, and smoother spacing across sheets",
+  "publishedAt": "2026-12-18T06:07:33Z"
 }
