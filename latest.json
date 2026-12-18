@@ -1,9 +1,9 @@
 {
-  "versionCode": 133,
-  "versionName": "1.0.33",
-  "apkUrl": "https://github.com/Simijaat/Cloudy-Pro-Releases/releases/download/v1.0.33/Cloudy-Pro-v1.0.33.apk",
-  "apkSha256": "69228b00bdc6d28da53c7e3782bb5043aa727eded7302dcb5ca59395703dd66a",
-  "apkSizeBytes": 18780114,
-  "releaseNotes": "- Distinct look between frosted Liquid Glass mode and clean solid Material surfaces across every screen\n- Local device profile photos with a circular top bar avatar that stays saved offline and across updates\n- New Unified Dock 3-zone connected capsule control bar in the video player\n- Refined pitch-black dark mode card contrast, consistent buttons, and smoother spacing across sheets",
-  "publishedAt": "2026-12-18T06:07:33Z"
+  "versionCode": 134,
+  "versionName": "1.0.34",
+  "apkUrl": "https://github.com/Simijaat/Cloudy-Pro-Releases/releases/download/v1.0.34/Cloudy-Pro-v1.0.34.apk",
+  "apkSha256": "3ef5d3c30c99474f3cf2642c83aa0a1e01c3b90866346743c7df445c37c0bab4",
+  "apkSizeBytes": 18798990,
+  "releaseNotes": "- Reliable local profile photo saving across every modern photo format and Android device\n- Interactive circular photo cropper with smooth pinch-to-zoom and drag positioning\n- Clean initials fallback monogram in your account header when no photo is selected\n- Polished Account sheet layout with a clearer avatar badge and cleaner controls",
+  "publishedAt": "2026-12-18T07:39:16Z"
 }
