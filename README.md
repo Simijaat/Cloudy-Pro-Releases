@@ -24,7 +24,7 @@ Official public binary distribution and over-the-air (OTA) update repository for
 - **Dual-Hash SHA-256 Verification (`Zero Wasted Bandwidth`):** Tracks both the original file SHA-256 and the cloud payload SHA-256. Monthly Exports automatically skip every photo or video already on your phone.
 - **Contacts Vault & Account-Aware Smart Merge:** Full device contact backup (GZIP-compressed), New-Device Wipe Guard, Restore Pre-Flight summary, and 1-tap Smart Merge to clean up duplicate contacts on your phone.
 - **Built-In Local Storage Insights:** Fast 2-pass SHA-256 duplicate file finder and `> 100 MB` heavy video analyzer with safe Android OS deletion.
-- **Native Device Integrations:** Frosted Glass **Home Screen Widgets** (`Cloudy Backup` & `Quick Backup`), a live **Quick Settings Tile**, 4 long-press **App Icon Shortcuts** across every launcher icon theme, progress-centric notifications with **Lock-Screen File Name Privacy** (ON by default), and a built-in **OEM Battery Optimization Helper**.
+- **Native Device Integrations:** Live transfer speed and ETA telemetry, Frosted Glass **Home Screen Widgets** (`Cloudy Backup` & `Quick Backup`), a live **Quick Settings Tile**, **Direct Share (`Share → Cloudy Pro`)** photo/video support, **Material You** monochrome themed icon support, dynamic **App Icon Shortcuts** (`Start/Pause/Resume Backup`, `Cloud Nodes`, `Contacts`, `Storage`) across every icon theme, progress-centric notifications with **Lock-Screen File Name Privacy** (ON by default), and a built-in **OEM Battery Optimization Helper**.
 - **Automatic In-App OTA Updates:** The app checks `latest.json` automatically after unlock, pauses any active backup/export safely before updating, verifies the downloaded APK's SHA-256 checksum, and installs in-place using a permanent release signing certificate.
 
 ---
@@ -32,16 +32,16 @@ Official public binary distribution and over-the-air (OTA) update repository for
 ## Latest Release Changelog
 
 <!-- LATEST_CHANGELOG_START -->
-### v1.0.36 (Build 136) — `2026-12-18T10:36:36Z`
+### v1.0.37 (Build 137) — `2026-12-18T14:19:53Z`
 
-- **Direct APK Download:** [`Cloudy-Pro-v1.0.36.apk`](https://github.com/Simijaat/Cloudy-Pro-Releases/releases/download/v1.0.36/Cloudy-Pro-v1.0.36.apk)
-- **SHA-256 Checksum:** `2dbf3af9295d73d0e7a1f6aa37194057e7c29a27237ab9c0177032ec00a56d67`
+- **Direct APK Download:** [`Cloudy-Pro-v1.0.37.apk`](https://github.com/Simijaat/Cloudy-Pro-Releases/releases/download/v1.0.37/Cloudy-Pro-v1.0.37.apk)
+- **SHA-256 Checksum:** `5aaccd936649b4512ffbbe3c8979639fb202fe3fa75c0b1e0d10c216c250e11e`
 
-- Resizable frosted glass Home Screen Widgets to check backup progress and start, pause, or resume transfers without showing individual file names
-- Live Android Quick Settings tile for one-tap background backup control directly from your notification shade
-- Long-press app icon shortcuts across all icon themes for instant access to Backup, Contacts Vault, Cloud Nodes, and Storage Insights
-- Progress-centric notifications with lock-screen file name privacy turned on by default
-- Device-tailored background battery optimization helper for Vivo, iQOO, Xiaomi, POCO, Oppo, Realme, OnePlus, and Samsung phones
+- Live transfer speed and remaining time (ETA) across in-app backup cards, expanded notifications, resizable home widgets, and the Quick Settings tile
+- Direct Share integration so you can send photos or videos straight to Cloudy Pro from your system Share sheet
+- Shorter, smarter app icon long-press shortcuts that dynamically switch between Start, Pause, and Resume Backup
+- Material You monochrome app icon support that adapts cleanly to your Android themed icons wallpaper palette
+- Cleaner home screen widget spacing and unified remaining item counts with lock-screen file name privacy preserved
 <!-- LATEST_CHANGELOG_END -->
 
 ---
