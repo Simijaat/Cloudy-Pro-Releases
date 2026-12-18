@@ -31,15 +31,15 @@ Official public binary distribution and over-the-air (OTA) update repository for
 ## Latest Release Changelog
 
 <!-- LATEST_CHANGELOG_START -->
-### v1.0.34 (Build 134) — `2026-12-18T07:39:16Z`
+### v1.0.35 (Build 135) — `2026-12-18T08:20:11Z`
 
-- **Direct APK Download:** [`Cloudy-Pro-v1.0.34.apk`](https://github.com/Simijaat/Cloudy-Pro-Releases/releases/download/v1.0.34/Cloudy-Pro-v1.0.34.apk)
-- **SHA-256 Checksum:** `3ef5d3c30c99474f3cf2642c83aa0a1e01c3b90866346743c7df445c37c0bab4`
+- **Direct APK Download:** [`Cloudy-Pro-v1.0.35.apk`](https://github.com/Simijaat/Cloudy-Pro-Releases/releases/download/v1.0.35/Cloudy-Pro-v1.0.35.apk)
+- **SHA-256 Checksum:** `570995e9fb637f457e71ce5433e9bacd171610a671b2299a6b4cf4df0a46da3f`
 
-- Reliable local profile photo saving across every modern photo format and Android device
-- Interactive circular photo cropper with smooth pinch-to-zoom and drag positioning
-- Clean initials fallback monogram in your account header when no photo is selected
-- Polished Account sheet layout with a clearer avatar badge and cleaner controls
+- Real-time frosted glass backdrop blur on the top bar and bottom navigation bars so scrolled cards and photos diffuse smoothly behind them
+- Sharper contrast and top-to-bottom shading behind the status bar and navigation tabs for crisp readability
+- Reliable local profile photo saving with interactive circular pinch-to-zoom cropping and initials monogram fallback
+- Polished Account sheet layout with cleaner controls and avatar badge alignment
 <!-- LATEST_CHANGELOG_END -->
 
 ---
