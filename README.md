@@ -24,6 +24,7 @@ Official public binary distribution and over-the-air (OTA) update repository for
 - **Dual-Hash SHA-256 Verification (`Zero Wasted Bandwidth`):** Tracks both the original file SHA-256 and the cloud payload SHA-256. Monthly Exports automatically skip every photo or video already on your phone.
 - **Contacts Vault & Account-Aware Smart Merge:** Full device contact backup (GZIP-compressed), New-Device Wipe Guard, Restore Pre-Flight summary, and 1-tap Smart Merge to clean up duplicate contacts on your phone.
 - **Built-In Local Storage Insights:** Fast 2-pass SHA-256 duplicate file finder and `> 100 MB` heavy video analyzer with safe Android OS deletion.
+- **Native Device Integrations:** Frosted Glass **Home Screen Widgets** (`Cloudy Backup` & `Quick Backup`), a live **Quick Settings Tile**, 4 long-press **App Icon Shortcuts** across every launcher icon theme, progress-centric notifications with **Lock-Screen File Name Privacy** (ON by default), and a built-in **OEM Battery Optimization Helper**.
 - **Automatic In-App OTA Updates:** The app checks `latest.json` automatically after unlock, pauses any active backup/export safely before updating, verifies the downloaded APK's SHA-256 checksum, and installs in-place using a permanent release signing certificate.
 
 ---
@@ -31,15 +32,16 @@ Official public binary distribution and over-the-air (OTA) update repository for
 ## Latest Release Changelog
 
 <!-- LATEST_CHANGELOG_START -->
-### v1.0.35 (Build 135) — `2026-12-18T08:20:11Z`
+### v1.0.36 (Build 136) — `2026-12-18T10:36:36Z`
 
-- **Direct APK Download:** [`Cloudy-Pro-v1.0.35.apk`](https://github.com/Simijaat/Cloudy-Pro-Releases/releases/download/v1.0.35/Cloudy-Pro-v1.0.35.apk)
-- **SHA-256 Checksum:** `570995e9fb637f457e71ce5433e9bacd171610a671b2299a6b4cf4df0a46da3f`
+- **Direct APK Download:** [`Cloudy-Pro-v1.0.36.apk`](https://github.com/Simijaat/Cloudy-Pro-Releases/releases/download/v1.0.36/Cloudy-Pro-v1.0.36.apk)
+- **SHA-256 Checksum:** `2dbf3af9295d73d0e7a1f6aa37194057e7c29a27237ab9c0177032ec00a56d67`
 
-- Real-time frosted glass backdrop blur on the top bar and bottom navigation bars so scrolled cards and photos diffuse smoothly behind them
-- Sharper contrast and top-to-bottom shading behind the status bar and navigation tabs for crisp readability
-- Reliable local profile photo saving with interactive circular pinch-to-zoom cropping and initials monogram fallback
-- Polished Account sheet layout with cleaner controls and avatar badge alignment
+- Resizable frosted glass Home Screen Widgets to check backup progress and start, pause, or resume transfers without showing individual file names
+- Live Android Quick Settings tile for one-tap background backup control directly from your notification shade
+- Long-press app icon shortcuts across all icon themes for instant access to Backup, Contacts Vault, Cloud Nodes, and Storage Insights
+- Progress-centric notifications with lock-screen file name privacy turned on by default
+- Device-tailored background battery optimization helper for Vivo, iQOO, Xiaomi, POCO, Oppo, Realme, OnePlus, and Samsung phones
 <!-- LATEST_CHANGELOG_END -->
 
 ---
