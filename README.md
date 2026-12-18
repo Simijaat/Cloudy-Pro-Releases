@@ -31,11 +31,12 @@ Official public binary distribution and over-the-air (OTA) update repository for
 ## Latest Release Changelog
 
 <!-- LATEST_CHANGELOG_START -->
-### v1.0.31 (Build 131) — `2026-12-18T04:57:48Z`
+### v1.0.32 (Build 132) — `2026-12-18T05:17:12Z`
 
-- **Direct APK Download:** [`Cloudy-Pro-v1.0.31.apk`](https://github.com/Simijaat/Cloudy-Pro-Releases/releases/download/v1.0.31/Cloudy-Pro-v1.0.31.apk)
-- **SHA-256 Checksum:** `9f5aa3451f78a159903652a20512a3d6395e019d6ddf02f33b5020647261bfcc`
+- **Direct APK Download:** [`Cloudy-Pro-v1.0.32.apk`](https://github.com/Simijaat/Cloudy-Pro-Releases/releases/download/v1.0.32/Cloudy-Pro-v1.0.32.apk)
+- **SHA-256 Checksum:** `5499e833336bb3d978d966f19284ca004b72e4cdda04b723d552555031080563`
 
+- Restored the smooth cold-start logo morph animation gliding your chosen app icon cleanly into the top bar
 - Decluttered Cloud Storage & Nodes with cleaner pool summaries, tonal inventory strips, and quick top-bar help access
 - Redesigned the Classic Bottom Navigation Bar with stacked Material 3 icons, smooth indicator pills, and finger-slide tab switching
 - Slimmed down the Cloud Backup card and tightened gallery spacing so more photos appear immediately on screen
