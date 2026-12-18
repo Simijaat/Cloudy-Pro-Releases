@@ -31,15 +31,15 @@ Official public binary distribution and over-the-air (OTA) update repository for
 ## Latest Release Changelog
 
 <!-- LATEST_CHANGELOG_START -->
-### v1.0.32 (Build 132) — `2026-12-18T05:17:12Z`
+### v1.0.33 (Build 133) — `2026-12-18T06:07:33Z`
 
-- **Direct APK Download:** [`Cloudy-Pro-v1.0.32.apk`](https://github.com/Simijaat/Cloudy-Pro-Releases/releases/download/v1.0.32/Cloudy-Pro-v1.0.32.apk)
-- **SHA-256 Checksum:** `5499e833336bb3d978d966f19284ca004b72e4cdda04b723d552555031080563`
+- **Direct APK Download:** [`Cloudy-Pro-v1.0.33.apk`](https://github.com/Simijaat/Cloudy-Pro-Releases/releases/download/v1.0.33/Cloudy-Pro-v1.0.33.apk)
+- **SHA-256 Checksum:** `69228b00bdc6d28da53c7e3782bb5043aa727eded7302dcb5ca59395703dd66a`
 
-- Restored the smooth cold-start logo morph animation gliding your chosen app icon cleanly into the top bar
-- Decluttered Cloud Storage & Nodes with cleaner pool summaries, tonal inventory strips, and quick top-bar help access
-- Redesigned the Classic Bottom Navigation Bar with stacked Material 3 icons, smooth indicator pills, and finger-slide tab switching
-- Slimmed down the Cloud Backup card and tightened gallery spacing so more photos appear immediately on screen
+- Distinct look between frosted Liquid Glass mode and clean solid Material surfaces across every screen
+- Local device profile photos with a circular top bar avatar that stays saved offline and across updates
+- New Unified Dock 3-zone connected capsule control bar in the video player
+- Refined pitch-black dark mode card contrast, consistent buttons, and smoother spacing across sheets
 <!-- LATEST_CHANGELOG_END -->
 
 ---
