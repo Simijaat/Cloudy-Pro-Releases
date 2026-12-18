@@ -31,15 +31,14 @@ Official public binary distribution and over-the-air (OTA) update repository for
 ## Latest Release Changelog
 
 <!-- LATEST_CHANGELOG_START -->
-### v1.0.30 (Build 130) — `2026-12-18T04:42:25Z`
+### v1.0.31 (Build 131) — `2026-12-18T04:57:48Z`
 
-- **Direct APK Download:** [`Cloudy-Pro-v1.0.30.apk`](https://github.com/Simijaat/Cloudy-Pro-Releases/releases/download/v1.0.30/Cloudy-Pro-v1.0.30.apk)
-- **SHA-256 Checksum:** `c717d5ff9290fe896f95caa3b090839da96578885c87b6d81a13674f1235a7a2`
+- **Direct APK Download:** [`Cloudy-Pro-v1.0.31.apk`](https://github.com/Simijaat/Cloudy-Pro-Releases/releases/download/v1.0.31/Cloudy-Pro-v1.0.31.apk)
+- **SHA-256 Checksum:** `9f5aa3451f78a159903652a20512a3d6395e019d6ddf02f33b5020647261bfcc`
 
-- Eliminated the cold-launch default icon flash so your chosen app icon appears directly on startup
-- Added a 1-tap Crash Log Reporter in Settings to copy or send sanitized crash diagnostics to Admin
-- Upgraded App Cache in Settings with live thumbnail and temp storage measurement plus 1-tap Clear Cache
-- Added silent Offline Zero-Nag mode for smooth offline gallery and contacts browsing without background error popups
+- Decluttered Cloud Storage & Nodes with cleaner pool summaries, tonal inventory strips, and quick top-bar help access
+- Redesigned the Classic Bottom Navigation Bar with stacked Material 3 icons, smooth indicator pills, and finger-slide tab switching
+- Slimmed down the Cloud Backup card and tightened gallery spacing so more photos appear immediately on screen
 <!-- LATEST_CHANGELOG_END -->
 
 ---
