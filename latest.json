@@ -1,9 +1,9 @@
 {
-  "versionCode": 129,
-  "versionName": "1.0.29",
-  "apkUrl": "https://github.com/Simijaat/Cloudy-Pro-Releases/releases/download/v1.0.29/Cloudy-Pro-v1.0.29.apk",
-  "apkSha256": "5b7e4cbc5b0b80e8d6e14de3dcc80fbc6fe54aa1134eec2f9c1743c5fa24e747",
-  "apkSizeBytes": 18724978,
-  "releaseNotes": "- Redesigned the Cloudy Pro emblem with a fused Cloud & Gallery silhouette and smoother launch animation\n- Added rich expandable backup and export notifications with live byte totals and Pause/Resume controls\n- Fixed stacked update popups so update prompts appear only once cleanly\n- Cleaned up release notes to show concise highlights without technical clutter\n- Added matching top header styling with a quick Dark/Light toggle on the Sign In screen",
-  "publishedAt": "2026-12-18T04:10:44Z"
+  "versionCode": 130,
+  "versionName": "1.0.30",
+  "apkUrl": "https://github.com/Simijaat/Cloudy-Pro-Releases/releases/download/v1.0.30/Cloudy-Pro-v1.0.30.apk",
+  "apkSha256": "c717d5ff9290fe896f95caa3b090839da96578885c87b6d81a13674f1235a7a2",
+  "apkSizeBytes": 18744386,
+  "releaseNotes": "- Eliminated the cold-launch default icon flash so your chosen app icon appears directly on startup\n- Added a 1-tap Crash Log Reporter in Settings to copy or send sanitized crash diagnostics to Admin\n- Upgraded App Cache in Settings with live thumbnail and temp storage measurement plus 1-tap Clear Cache\n- Added silent Offline Zero-Nag mode for smooth offline gallery and contacts browsing without background error popups",
+  "publishedAt": "2026-12-18T04:42:25Z"
 }
