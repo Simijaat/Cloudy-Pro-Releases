@@ -31,10 +31,10 @@ Official public binary distribution and over-the-air (OTA) update repository for
 ## Latest Release Changelog
 
 <!-- LATEST_CHANGELOG_START -->
-### v1.0.27 (Build 127) — `2026-12-17T20:21:27Z`
+### v1.0.28 (Build 128) — `2026-12-18T02:55:55Z`
 
-- **Direct APK Download:** [`Cloudy-Pro-v1.0.27.apk`](https://github.com/Simijaat/Cloudy-Pro-Releases/releases/download/v1.0.27/Cloudy-Pro-v1.0.27.apk)
-- **SHA-256 Checksum:** `32fce8d689028d4739bf26258b152cf3be85355731df72421930865350266b8a`
+- **Direct APK Download:** [`Cloudy-Pro-v1.0.28.apk`](https://github.com/Simijaat/Cloudy-Pro-Releases/releases/download/v1.0.28/Cloudy-Pro-v1.0.28.apk)
+- **SHA-256 Checksum:** `4773eaf032bca7f1f366f9d13109fb4fe58b3d35f21ac914ba28712058c9e6cb`
 
 **[2026-12-17] Flagship Motion, Dynamic App Icon Switcher, Delayed Biometrics & Appearance Engine Upgrade**
 
@@ -50,6 +50,18 @@ Official public binary distribution and over-the-air (OTA) update repository for
   - Gated automatic `BiometricPrompt` invocation on `isLaunchMorphComplete == true` plus a `900ms` settle delay, verifying `enteredPin.isEmpty()`, `!isUnlocked`, `Lifecycle.State.RESUMED`, and `!activity.isFinishing && !activity.isDestroyed` before prompting.
 - **Upgraded `Appearance & Visuals` Engine (`ThemePreferences.kt`, `SessionStore.kt`, `AuthRepository.kt`, `MainViewModel.kt`, `Color.kt`, `Theme.kt`, `LiquidGlass.kt`, `CloudyToastHost.kt`, `MorphingBottomDock.kt`, `DeviceGalleryScreen.kt`, `SettingsScreen.kt`, `ThemeAppearanceScreen.kt`, `strings.xml`):**
   - Replaced the legacy theme card with segmented `System` | `Light` | `Dark` pills, an expandable `App Icon` selector with 4 live circular previews + confirmation prompt, and 5 Visual Mode toggles (`Cloudy Signature Theme` with 5 inline accent swatches, `AMOLED Mode` `#000000` canvas / `#0B0F17` cards, `Dynamic Color` Material You API 31+ mutually exclusive with Signature Theme, `Liquid Glass` translucent vs crisp solid M3 mode across surfaces/headers/docks/toasts, and `Material 3 Navigation Bar` toggling between `MorphingBottomDock` and `ClassicMaterial3BottomBar`) plus a real-time `LIVE PREVIEW` card.
+- ================================================================================
+- [2026-12-17 12:22] Sliding Liquid Glass Navigation Bar & Media3 Video Player Customization Overhaul
+- ================================================================================
+- **Sliding Liquid Glass Bottom Navigation Bar (`MorphingBottomDock.kt`):**
+  - Upgraded BOTH `MorphingBottomDock` (`Material 3 Navigation Bar = ON`) and `ClassicMaterial3BottomBar` (`Material 3 Navigation Bar = OFF`) with a shared `SlidingTwoTabTrack` supporting smooth horizontal finger-slide tab switching via `detectHorizontalDragGestures`.
+  - Safely inset horizontal gesture tracking (`>= 24.dp` from screen edges) so Android's system predictive Back edge gesture is never intercepted.
+  - Animated a translucent `Liquid Glass` active lens pill with bright top rim highlight (or crisp tonal M3 pill when `Liquid Glass` is OFF) using `spring(dampingRatio = 0.78f, stiffness = 420f)`, firing `HapticFeedbackType.TextHandleMove` when crossing the 50% midpoint and snapping cleanly on release while preserving tap switching and scroll-collapse.
+- **Flagship Media3 Video Player Overhaul (`ThemePreferences.kt`, `SessionStore.kt`, `AuthRepository.kt`, `MainViewModel.kt`, `Color.kt`, `Theme.kt`, `PlayerStyleControls.kt`, `LiquidVideoPlayer.kt`, `MediaViewerScreen.kt`, `ThemeAppearanceScreen.kt`, `SettingsScreen.kt`, `MainShell.kt`, `MainActivity.kt`, `strings.xml`):**
+  - Added 5 persisted `PlayerButtonStyle` presets (`EXPRESSIVE_PILL`, `LABELED_PILL`, `CLASSIC_CIRCLE`, `SOFT_SQUIRCLE`, `SOFT_OVAL`) with high-contrast dark frosted glass containers, `1.dp` hairline borders, and `0.94f` scale-press feedback (`StyledPlayerTransportRow`).
+  - Added 3 persisted `SeekbarStyle` renderers (`DEFAULT`, `WAVY` with battery-safe playback-only sine wave animation, `WAVEFORM` sculpted envelope contour) with exact tap-to-seek, drag scrubbing, and elapsed/remaining (`0:00 / -3:38`) time display (`StyledVideoSeekbar`).
+  - Added full-open (`skipPartiallyExpanded = true`) `PlayerButtonStylePreviewSheet` and `SeekbarStylePreviewSheet` with live dark previews + `Cancel` / `Apply` pills, accessible both from `Appearance & Visuals` and from the Video Player's top-right `⋮` overflow menu (`ViewerTopBar`).
+  - Added the balanced 3-segment glass utility bar (`VideoUtilitySegmentBar`) below the seekbar for `Speed` (`1x` -> `1.25x` -> `1.5x` -> `2x` -> `0.5x`), `Mute/Unmute`, and `Loop/Repeat`, alongside `3.5s` auto-hide, single-tap reveal, double-tap left/right `±10s` seek indicators, and vertical left/right brightness & volume swipe gestures.
 <!-- LATEST_CHANGELOG_END -->
 
 ---
