@@ -1,9 +1,9 @@
 {
-  "versionCode": 136,
-  "versionName": "1.0.36",
-  "apkUrl": "https://github.com/Simijaat/Cloudy-Pro-Releases/releases/download/v1.0.36/Cloudy-Pro-v1.0.36.apk",
-  "apkSha256": "2dbf3af9295d73d0e7a1f6aa37194057e7c29a27237ab9c0177032ec00a56d67",
-  "apkSizeBytes": 18871430,
-  "releaseNotes": "- Resizable frosted glass Home Screen Widgets to check backup progress and start, pause, or resume transfers without showing individual file names\n- Live Android Quick Settings tile for one-tap background backup control directly from your notification shade\n- Long-press app icon shortcuts across all icon themes for instant access to Backup, Contacts Vault, Cloud Nodes, and Storage Insights\n- Progress-centric notifications with lock-screen file name privacy turned on by default\n- Device-tailored background battery optimization helper for Vivo, iQOO, Xiaomi, POCO, Oppo, Realme, OnePlus, and Samsung phones",
-  "publishedAt": "2026-12-18T10:36:36Z"
+  "versionCode": 137,
+  "versionName": "1.0.37",
+  "apkUrl": "https://github.com/Simijaat/Cloudy-Pro-Releases/releases/download/v1.0.37/Cloudy-Pro-v1.0.37.apk",
+  "apkSha256": "5aaccd936649b4512ffbbe3c8979639fb202fe3fa75c0b1e0d10c216c250e11e",
+  "apkSizeBytes": 18890418,
+  "releaseNotes": "- Live transfer speed and remaining time (ETA) across in-app backup cards, expanded notifications, resizable home widgets, and the Quick Settings tile\n- Direct Share integration so you can send photos or videos straight to Cloudy Pro from your system Share sheet\n- Shorter, smarter app icon long-press shortcuts that dynamically switch between Start, Pause, and Resume Backup\n- Material You monochrome app icon support that adapts cleanly to your Android themed icons wallpaper palette\n- Cleaner home screen widget spacing and unified remaining item counts with lock-screen file name privacy preserved",
+  "publishedAt": "2026-12-18T14:19:53Z"
 }
