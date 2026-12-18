@@ -31,15 +31,15 @@ Official public binary distribution and over-the-air (OTA) update repository for
 ## Latest Release Changelog
 
 <!-- LATEST_CHANGELOG_START -->
-### v1.0.33 (Build 133) — `2026-12-18T06:07:33Z`
+### v1.0.34 (Build 134) — `2026-12-18T07:39:16Z`
 
-- **Direct APK Download:** [`Cloudy-Pro-v1.0.33.apk`](https://github.com/Simijaat/Cloudy-Pro-Releases/releases/download/v1.0.33/Cloudy-Pro-v1.0.33.apk)
-- **SHA-256 Checksum:** `69228b00bdc6d28da53c7e3782bb5043aa727eded7302dcb5ca59395703dd66a`
+- **Direct APK Download:** [`Cloudy-Pro-v1.0.34.apk`](https://github.com/Simijaat/Cloudy-Pro-Releases/releases/download/v1.0.34/Cloudy-Pro-v1.0.34.apk)
+- **SHA-256 Checksum:** `3ef5d3c30c99474f3cf2642c83aa0a1e01c3b90866346743c7df445c37c0bab4`
 
-- Distinct look between frosted Liquid Glass mode and clean solid Material surfaces across every screen
-- Local device profile photos with a circular top bar avatar that stays saved offline and across updates
-- New Unified Dock 3-zone connected capsule control bar in the video player
-- Refined pitch-black dark mode card contrast, consistent buttons, and smoother spacing across sheets
+- Reliable local profile photo saving across every modern photo format and Android device
+- Interactive circular photo cropper with smooth pinch-to-zoom and drag positioning
+- Clean initials fallback monogram in your account header when no photo is selected
+- Polished Account sheet layout with a clearer avatar badge and cleaner controls
 <!-- LATEST_CHANGELOG_END -->
 
 ---
@@ -57,6 +57,10 @@ Official public binary distribution and over-the-air (OTA) update repository for
 
 ### 1. Download & Install the APK
 1. Open the [**Latest Release**](https://github.com/Simijaat/Cloudy-Pro-Releases/releases/latest) on your Android phone and download `Cloudy-Pro-v1.0.x.apk`.
+
+> [!IMPORTANT]
+> **Google Play Protect Warning Notice:** Because **Cloudy Pro Native** is distributed directly outside the Google Play Store as an independent release APK, Android may show a **"Play Protect doesn't recognize this app's developer"** warning during installation. This is completely normal for direct GitHub APKs — tap **More details → Install anyway** to continue safely. Every APK here is built deterministically from source via GitHub Actions and verified with a published **SHA-256** checksum in [`latest.json`](https://raw.githubusercontent.com/Simijaat/Cloudy-Pro-Releases/main/latest.json).
+
 2. Tap the downloaded APK to install. If prompted by Android, allow **Install unknown apps** for your browser.
 3. For all future updates, Cloudy Pro will notify you automatically inside the app and verify the update's SHA-256 signature before installing in-place.
 
