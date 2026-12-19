@@ -32,10 +32,10 @@ Official public binary distribution and over-the-air (OTA) update repository for
 ## Latest Release Changelog
 
 <!-- LATEST_CHANGELOG_START -->
-### v1.0.37 (Build 137) — `2026-12-18T14:19:53Z`
+### v1.0.38 (Build 138) — `2026-12-19T07:36:30Z`
 
-- **Direct APK Download:** [`Cloudy-Pro-v1.0.37.apk`](https://github.com/Simijaat/Cloudy-Pro-Releases/releases/download/v1.0.37/Cloudy-Pro-v1.0.37.apk)
-- **SHA-256 Checksum:** `5aaccd936649b4512ffbbe3c8979639fb202fe3fa75c0b1e0d10c216c250e11e`
+- **Direct APK Download:** [`Cloudy-Pro-v1.0.38.apk`](https://github.com/Simijaat/Cloudy-Pro-Releases/releases/download/v1.0.38/Cloudy-Pro-v1.0.38.apk)
+- **SHA-256 Checksum:** `035bc9e8ce07d67c0f4cae046900a53be949867cd9e4a4ede42dc5da7253ba46`
 
 - Live transfer speed and remaining time (ETA) across in-app backup cards, expanded notifications, resizable home widgets, and the Quick Settings tile
 - Direct Share integration so you can send photos or videos straight to Cloudy Pro from your system Share sheet
